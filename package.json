@@ -1,0 +1,44 @@
+{
+  "name": "agent-huo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "ask": "tsx src/index.ts",
+    "chat": "tsx src/index.ts -i",
+    "ui": "tsx src/ui/demo.tsx",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "setup:browser": "playwright install chromium",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@tavily/core": "^1.0.0",
+    "axios": "^1.21.0",
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "cheerio": "^1.2.0",
+    "commander": "^14.0.3",
+    "dotenv": "^18.0.10",
+    "ink": "^6.8.0",
+    "mathjs": "^15.2.0",
+    "openai": "^6.49.0",
+    "ora": "^5.4.1",
+    "playwright": "^1.65.1",
+    "react": "^19.3.1",
+    "react-devtools-core": "^8.0.0"
+  }
+}
